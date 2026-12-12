@@ -1,0 +1,7 @@
+{
+  "appId": "ma.ennesaly.scanproduct",
+  "appName": "scanproduct by EN-NESALY",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
